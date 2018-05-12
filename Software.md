@@ -8,7 +8,7 @@ The LCDs are built around a controller chip : the Hitach HD44780. Initially Hita
 So, from a top-level view here is how it works: 
 1. Create one (or more) instance(s) from the HD44780 class. These are the sw-representations of your displays. You pass the displayType and I2C address as parameters. In simple projects, typically these will be global objects.
 
-**`HD44780 theDisplay(displayType::Type16X1, 0x3F);     // Create an instance named 'theDisplay' of type 16x2 and on I2C address 0x3F`**
+**`HD44780 theDisplay(displayType::Type16X2, 0x3F);     // Create an instance named 'theDisplay' of type 16x2 and on I2C address 0x3F`**
 
 2. Then build your text-to-be-displayed in the microControllers copy of displayRam, calling 
 
