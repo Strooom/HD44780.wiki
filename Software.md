@@ -10,11 +10,15 @@ So, from a top-level view here is how it works:
 
 **`HD44780 theDisplay(displayType::Type16X2, 0x3F);     // Create an instance named 'theDisplay' of type 16x2 and on I2C address 0x3F`**
 
-2. Then build your text-to-be-displayed in the microControllers copy of displayRam, calling 
+2. After creating the instance, but before writing data to it, initialize the display, once.
+
+**`theDisplay.initialize()`**
+
+3. Then build your text-to-be-displayed in the microControllers copy of displayRam, calling 
 
 **`theDisplay.print("Hello World", 0, 0);`**
 
-3. When ready to show the text, call 
+4. When ready to show the text, call 
 
 **`theDisplay.refresh();`**
 
