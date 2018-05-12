@@ -1,4 +1,5 @@
-When writing a driver for these displays, here are some considerations : 
+The LCDs are built around a controller chip : the Hitach HD44780. Initially Hitachi included a number of features in this chip, some which are rarely used. So in order to keep this library compact, easy to read and easy to extend, I had the following in mind : 
+
 * they come in various 'sizes' : most common is 2 lines of 16 characters (16x2), but there are also 16x1, 20x2, 20x4, 40x2 and other sizes available.
 * you may want to use more than 1 display in a design. When using I2C that means simply putting more displays in parallel on the I2C bus, each one with a different address. The PCF8574 supports 8 different addresses, typically through joining a pair of solder pads, typically called A0, A1, A2
 * the HD44780 driver can do some 'fancy' stuff like shifting and scrolling text. However, in real life, I've never seen this being used : the more flexible approach is to do all that in the microController instead of in the HD44780 display-controller.
