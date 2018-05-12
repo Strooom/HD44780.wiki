@@ -6,3 +6,7 @@ To further reduce th enumber of pins, you can put a PCF8574 between your microco
 Although a bit more complex, The I2C version is the more practical when prototyping.
 
 ![Interacing the LCD with I2C](https://github.com/Strooom/HD44780/blob/master/extras/LCD%20I2C%20interface%20schematic.png)
+
+Mechanically, it looks like this : 
+
+![Backpack on LCD](https://github.com/Strooom/HD44780/blob/master/extras/images/I2C%20backpack%20on%20LCD.png)
