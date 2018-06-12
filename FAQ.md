@@ -9,3 +9,10 @@ When you have a display in your hand, it's as easy as identifying the driver chi
 Q : Does this library support multiple displays ?
 
 A : Yes, create as many as you have memory. Each one will live on its own I2C-address. You can mix different types.
+
+
+***
+
+Q : Why do you build the contents of the display into microcontroller (Arduino) memory, instead of writing it directly into the display ram ?
+
+A : The reason is that there is a rather awkward mapping from display-row/column to the displayRam address. The displayData in the microcontroller abstracts that detail away, making it simple for any user of the class to simply write onto row/column
