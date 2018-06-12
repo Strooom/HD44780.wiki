@@ -8,4 +8,4 @@ When you have a display in your hand, it's as easy as identifying the driver chi
 
 Q : Does this library support multiple displays ?
 
-A : Yes, create as many as you have memory. Each one will lve on its own I2C-address. You can mix different types.
+A : Yes, create as many as you have memory. Each one will live on its own I2C-address. You can mix different types.
