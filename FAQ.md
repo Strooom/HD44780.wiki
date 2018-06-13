@@ -29,4 +29,4 @@ A : Initialization of the HD44780 requires to write data to it. This requires fo
 
 Q : Why do you use dynamic memory for the displayData ?
 
-A : Because the amount of memory needed depends on the type of display, and the number of displays in your project.
+A : Because the amount of memory needed depends on the type of display, and the number of displays in your project. Don't worry about it, it's done through standard C++ statements and not using any alloc() or malloc() functions.
