@@ -22,7 +22,7 @@ A : The reason is that there is a rather awkward mapping from display-row/column
 
 Q : Why do you need a member-function 'initialize()' ? Can't you do that in the constructor ?
 
-A : Initialization of the HD44780 requires to write data to it. This requires for the I2C to function. Apparently the 'Wire' library doesn't work before execution reaches the setup() function. When you create a global HD44780 object, the constructor is executed **before **the setup() function
+A : Initialization of the HD44780 requires to write data to it. This requires for the I2C-interface to function. Apparently the 'Wire' library doesn't work before execution reaches the setup() function. When you create a global HD44780 object, the constructor is executed **before **the setup() function
 
 
 ***
