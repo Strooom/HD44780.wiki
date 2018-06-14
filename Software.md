@@ -6,11 +6,11 @@ The LCDs are built around a controller chip : the **Hitachi HD44780**. Initially
 * The HD44780 has its own displayRAM memory (80 bytes), so you could write your text-to-be-displayed directly in there, but the more common approach is to build the text-to-be-displayed in some 'displayRAM' memory in your microcontroller, then copy all of that memory to the display in one operation.  
 
 So, from a top-level view here is how it works:  
-1. Create one (or more) instance(s) from the HD44780 class. These are the sw-representations of your displays. You pass the displayType and I2C address* as parameters. In simple projects, typically these will be global objects.
+1. Create one (or more) instance(s) from the HD44780 class. These are the sw-representations of your displays. You pass the displayType and I2C address(*) as parameters. In simple projects, typically these will be global objects.
 
 **`HD44780 theDisplay(displayType::Type16X2, 0x3F);`**
 
-* note : for most LDC to I2C interfaces, the I2C-address is either 0x3F or 0x27.
+(*) note : for most LDC to I2C interfaces, the I2C-address is either 0x3F or 0x27.
 
 2. After creating the instance, but before writing data to it, initialize the display, once.
 
